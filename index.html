@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOTO BEAST - Premium Heavy Bikes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader with Bike Sound -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="bike-silhouette"></div>
+            <div class="loader-text">MOTO BEAST</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-tagline">Unleash The Beast</p>
+        </div>
+    </div>
+
+    <!-- Audio for bike sound -->
+    <audio id="bikeSound" preload="auto">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-motorcycle"></i></span>
+                <span class="logo-text">MOTO<span class="accent">BEAST</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="models.html">Models</a></li>
+                <li><a href="engines.html">Engines</a></li>
+                <li><a href="dealers.html">Dealers</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="appointment.html" class="btn btn-primary">Book Test Ride</a>
+                <button class="sound-toggle" id="soundToggle">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Speedometer -->
+    <section class="hero">
+        <div class="hero-bg-video">
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="glitch" data-text="HAYABUSA">HAYABUSA</h1>
+                <p class="hero-subtitle">The Ultimate Predator</p>
+                <p class="hero-desc">Experience the legendary speed machine that redefined what's possible on two wheels.</p>
+                <div class="hero-buttons">
+                    <a href="models.html" class="btn btn-primary">Explore Models</a>
+                    <a href="appointment.html" class="btn btn-outline">Book Demo</a>
+                </div>
+            </div>
+            <div class="speedometer-container">
+                <div class="speedometer">
+                    <div class="speed-dial">
+                        <div class="speed-marks"></div>
+                        <div class="speed-needle"></div>
+                        <div class="speed-center"></div>
+                    </div>
+                    <div class="speed-display">
+                        <span class="speed-value">0</span>
+                        <span class="speed-unit">KM/H</span>
+                    </div>
+                    <div class="acceleration-bar">
+                        <div class="accel-fill"></div>
+                        <span class="accel-label">0-100: 2.6s</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-slider-nav">
+            <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+            <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+</body>
+</html>
+
+    <!-- Featured Bikes Section -->
+    <section class="featured-bikes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Collection</span>
+                <h2 class="section-title">Featured <span class="accent">Beasts</span></h2>
+                <p class="section-desc">Discover our handpicked selection of the world's most powerful machines</p>
+            </div>
+            <div class="bikes-grid">
+                <div class="bike-card" data-aos="fade-up">
+                    <div class="bike-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="Suzuki Hayabusa">
+                        <div class="bike-overlay">
+                            <span class="bike-tag">Legendary</span>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Suzuki Hayabusa</h3>
+                        <div class="bike-specs">
+                            <span><i class="fas fa-tachometer-alt"></i> 299 km/h</span>
+                            <span><i class="fas fa-cog"></i> 1340cc</span>
+                            <span><i class="fas fa-bolt"></i> 190 HP</span>
+                        </div>
+                        <p class="bike-price">Starting at $18,599</p>
+                        <a href="models.html" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+                <div class="bike-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bike-image">
+                        <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=600" alt="Kawasaki Ninja H2">
+                        <div class="bike-overlay">
+                            <span class="bike-tag">Supercharged</span>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>Kawasaki Ninja H2</h3>
+                        <div class="bike-specs">
+                            <span><i class="fas fa-tachometer-alt"></i> 330 km/h</span>
+                            <span><i class="fas fa-cog"></i> 998cc</span>
+                            <span><i class="fas fa-bolt"></i> 228 HP</span>
+                        </div>
+                        <p class="bike-price">Starting at $29,500</p>
+                        <a href="models.html" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+                <div class="bike-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bike-image">
+                        <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=600" alt="BMW S1000RR">
+                        <div class="bike-overlay">
+                            <span class="bike-tag">Precision</span>
+                        </div>
+                    </div>
+                    <div class="bike-info">
+                        <h3>BMW S1000RR</h3>
+                        <div class="bike-specs">
+                            <span><i class="fas fa-tachometer-alt"></i> 303 km/h</span>
+                            <span><i class="fas fa-cog"></i> 999cc</span>
+                            <span><i class="fas fa-bolt"></i> 205 HP</span>
+                        </div>
+                        <p class="bike-price">Starting at $17,895</p>
+                        <a href="models.html" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-motorcycle"></i></div>
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-label">Bike Models</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number" data-target="50000">0</div>
+                    <div class="stat-label">Happy Riders</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-store"></i></div>
+                    <div class="stat-number" data-target="200">0</div>
+                    <div class="stat-label">Dealers Worldwide</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="stat-number" data-target="25">0</div>
+                    <div class="stat-label">Racing Titles</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engine Showcase -->
+    <section class="engine-showcase">
+        <div class="container">
+            <div class="engine-content">
+                <div class="engine-visual">
+                    <div class="engine-animation">
+                        <div class="piston piston-1"></div>
+                        <div class="piston piston-2"></div>
+                        <div class="piston piston-3"></div>
+                        <div class="piston piston-4"></div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=600" alt="Engine" class="engine-img">
+                </div>
+                <div class="engine-info">
+                    <span class="section-tag">Power Within</span>
+                    <h2 class="section-title">Heart of the <span class="accent">Beast</span></h2>
+                    <p>Our engines are masterpieces of engineering, delivering raw power with precision control. Each component is crafted to perfection, ensuring maximum performance and reliability.</p>
+                    <ul class="engine-features">
+                        <li><i class="fas fa-check-circle"></i> Advanced Fuel Injection System</li>
+                        <li><i class="fas fa-check-circle"></i> Liquid-Cooled Technology</li>
+                        <li><i class="fas fa-check-circle"></i> Variable Valve Timing</li>
+                        <li><i class="fas fa-check-circle"></i> Titanium Exhaust Valves</li>
+                    </ul>
+                    <a href="engines.html" class="btn btn-primary">Explore Engines</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our <span class="accent">Riders</span> Say</h2>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The Hayabusa changed my life. The power, the precision, the pure adrenaline - nothing compares to it. MOTO BEAST delivered an experience beyond my expectations."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="Customer">
+                        <div>
+                            <h4>Michael Rodriguez</h4>
+                            <span>Hayabusa Owner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"From the moment I walked into the showroom to the day I rode my Ninja H2 home, the service was impeccable. These guys know their bikes!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="Customer">
+                        <div>
+                            <h4>James Chen</h4>
+                            <span>Ninja H2 Owner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The BMW S1000RR is a work of art. MOTO BEAST helped me find the perfect machine for both track days and weekend rides."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="Customer">
+                        <div>
+                            <h4>David Thompson</h4>
+                            <span>S1000RR Owner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="test-btn prev"><i class="fas fa-arrow-left"></i></button>
+                <button class="test-btn next"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-bg"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to <span class="accent">Ride</span>?</h2>
+                <p>Book your test ride today and experience the thrill of riding a beast.</p>
+                <div class="cta-buttons">
+                    <a href="appointment.html" class="btn btn-primary btn-large">Book Test Ride</a>
+                    <a href="dealers.html" class="btn btn-outline btn-large">Find Dealer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon"><i class="fas fa-motorcycle"></i></span>
+                        <span class="logo-text">MOTO<span class="accent">BEAST</span></span>
+                    </a>
+                    <p>Premium heavy bikes for those who dare to ride the extraordinary.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="models.html">Models</a></li>
+                        <li><a href="engines.html">Engines</a></li>
+                        <li><a href="dealers.html">Dealers</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="appointment.html">Book Test Ride</a></li>
+                        <li><a href="#">Service Centers</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for latest updates and offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MOTO BEAST. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

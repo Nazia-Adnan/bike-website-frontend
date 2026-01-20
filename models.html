@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Models - MOTO BEAST</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-motorcycle"></i></span>
+                <span class="logo-text">MOTO<span class="accent">BEAST</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="models.html" class="active">Models</a></li>
+                <li><a href="engines.html">Engines</a></li>
+                <li><a href="dealers.html">Dealers</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="appointment.html" class="btn btn-primary">Book Test Ride</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg" style="background-image: url('https://images.unsplash.com/photo-1558981285-6f0c94958bb6?w=1920')"></div>
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Our <span class="accent">Models</span></h1>
+                <p>Discover the ultimate collection of heavy bikes built for speed, power, and passion</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Models</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label>Category</label>
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="sport">Sport Bikes</option>
+                        <option value="touring">Touring</option>
+                        <option value="cruiser">Cruiser</option>
+                        <option value="adventure">Adventure</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Brand</label>
+                    <select id="brandFilter">
+                        <option value="all">All Brands</option>
+                        <option value="suzuki">Suzuki</option>
+                        <option value="kawasaki">Kawasaki</option>
+                        <option value="bmw">BMW</option>
+                        <option value="ducati">Ducati</option>
+                        <option value="honda">Honda</option>
+                        <option value="yamaha">Yamaha</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Price Range</label>
+                    <select id="priceFilter">
+                        <option value="all">All Prices</option>
+                        <option value="0-15000">Under $15,000</option>
+                        <option value="15000-25000">$15,000 - $25,000</option>
+                        <option value="25000-50000">$25,000 - $50,000</option>
+                        <option value="50000+">$50,000+</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary filter-btn">Apply Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Models Grid -->
+    <section class="models-section">
+        <div class="container">
+            <div class="models-grid">
+                <!-- Suzuki Hayabusa -->
+                <div class="model-card reveal" data-category="sport" data-brand="suzuki">
+                    <div class="model-badge">Legendary</div>
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="Suzuki Hayabusa">
+                        <div class="model-overlay">
+                            <a href="appointment.html" class="btn btn-primary">Book Test Ride</a>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <div class="model-brand">Suzuki</div>
+                        <h3>Hayabusa GSX1300R</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>299 km/h</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <span>1340cc</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>190 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>264 kg</span>
+                            </div>
+                        </div>
+                        <p class="model-desc">The legendary Hayabusa continues to reign as the ultimate sport-touring machine with unmatched acceleration and top speed.</p>
+                        <div class="model-footer">
+                            <span class="model-price">$18,599</span>
+                            <a href="#" class="model-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kawasaki Ninja H2 -->
+                <div class="model-card reveal" data-category="sport" data-brand="kawasaki">
+                    <div class="model-badge hot">Supercharged</div>
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=600" alt="Kawasaki Ninja H2">
+                        <div class="model-overlay">
+                            <a href="appointment.html" class="btn btn-primary">Book Test Ride</a>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <div class="model-brand">Kawasaki</div>
+                        <h3>Ninja H2</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>330 km/h</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <span>998cc</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>228 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>238 kg</span>
+                            </div>
+                        </div>
+                        <p class="model-desc">The world's only supercharged production motorcycle. A technological marvel that pushes the boundaries of performance.</p>
+                        <div class="model-footer">
+                            <span class="model-price">$29,500</span>
+                            <a href="#" class="model-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BMW S1000RR -->
+                <div class="model-card reveal" data-category="sport" data-brand="bmw">
+                    <div class="model-badge">Track Ready</div>
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=600" alt="BMW S1000RR">
+                        <div class="model-overlay">
+                            <a href="appointment.html" class="btn btn-primary">Book Test Ride</a>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <div class="model-brand">BMW</div>
+                        <h3>S1000RR</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>303 km/h</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <span>999cc</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>205 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>197 kg</span>
+                            </div>
+                        </div>
+                        <p class="model-desc">German engineering at its finest. The S1000RR delivers precision handling and explosive power for track and street.</p>
+                        <div class="model-footer">
+                            <span class="model-price">$17,895</span>
+                            <a href="#" class="model-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ducati Panigale V4 -->
+                <div class="model-card reveal" data-category="sport" data-brand="ducati">
+                    <div class="model-badge hot">Italian Beast</div>
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=600" alt="Ducati Panigale V4">
+                        <div class="model-overlay">
+                            <a href="appointment.html" class="btn btn-primary">Book Test Ride</a>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <div class="model-brand">Ducati</div>
+                        <h3>Panigale V4</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>310 km/h</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <span>1103cc</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>214 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>198 kg</span>
+                            </div>
+                        </div>
+                        <p class="model-desc">Born from MotoGP DNA, the Panigale V4 represents the pinnacle of Italian superbike engineering and design.</p>
+                        <div class="model-footer">
+                            <span class="model-price">$23,295</span>
+                            <a href="#" class="model-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Honda CBR1000RR-R -->
+                <div class="model-card reveal" data-category="sport" data-brand="honda">
+                    <div class="model-badge">Fireblade</div>
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?w=600" alt="Honda CBR1000RR-R">
+                        <div class="model-overlay">
+                            <a href="appointment.html" class="btn btn-primary">Book Test Ride</a>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <div class="model-brand">Honda</div>
+                        <h3>CBR1000RR-R Fireblade</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>299 km/h</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <span>999cc</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>214 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>201 kg</span>
+                            </div>
+                        </div>
+                        <p class="model-desc">Honda's flagship superbike with RC213V-S derived technology. Pure racing performance for the street.</p>
+                        <div class="model-footer">
+                            <span class="model-price">$28,500</span>
+                            <a href="#" class="model-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Yamaha YZF-R1 -->
+                <div class="model-card reveal" data-category="sport" data-brand="yamaha">
+                    <div class="model-badge">Crossplane</div>
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=600" alt="Yamaha YZF-R1">
+                        <div class="model-overlay">
+                            <a href="appointment.html" class="btn btn-primary">Book Test Ride</a>
+                        </div>
+                    </div>
+                    <div class="model-content">
+                        <div class="model-brand">Yamaha</div>
+                        <h3>YZF-R1</h3>
+                        <div class="model-specs">
+                            <div class="spec">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>299 km/h</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-cog"></i>
+                                <span>998cc</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-bolt"></i>
+                                <span>197 HP</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>201 kg</span>
+                            </div>
+                        </div>
+                        <p class="model-desc">MotoGP technology meets street performance. The R1's crossplane engine delivers unmatched linear power delivery.</p>
+                        <div class="model-footer">
+                            <span class="model-price">$17,399</span>
+                            <a href="#" class="model-link">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon"><i class="fas fa-motorcycle"></i></span>
+                        <span class="logo-text">MOTO<span class="accent">BEAST</span></span>
+                    </a>
+                    <p>Premium heavy bikes for those who dare to ride the extraordinary.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="models.html">Models</a></li>
+                        <li><a href="engines.html">Engines</a></li>
+                        <li><a href="dealers.html">Dealers</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="appointment.html">Book Test Ride</a></li>
+                        <li><a href="#">Service Centers</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for latest updates and offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MOTO BEAST. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

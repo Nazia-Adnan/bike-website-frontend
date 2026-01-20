@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Test Ride - MOTO BEAST</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-motorcycle"></i></span>
+                <span class="logo-text">MOTO<span class="accent">BEAST</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="models.html">Models</a></li>
+                <li><a href="engines.html">Engines</a></li>
+                <li><a href="dealers.html">Dealers</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="appointment.html" class="btn btn-primary">Book Test Ride</a>
+            </div>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg" style="background-image: url('https://images.unsplash.com/photo-1558981359-219d6364c9c8?w=1920')"></div>
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Book a <span class="accent">Test Ride</span></h1>
+                <p>Experience the thrill firsthand - schedule your demo ride today</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Book Test Ride</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section class="appointment-section">
+        <div class="container">
+            <div class="appointment-grid">
+                <div class="appointment-info reveal-left">
+                    <h3>Why Book a <span class="accent">Test Ride</span>?</h3>
+                    <p>Nothing compares to the feeling of actually riding the machine you've been dreaming about. Our test ride experience is designed to give you the full sensation of what it means to own a MOTO BEAST.</p>
+                    
+                    <div class="appointment-benefits">
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fas fa-motorcycle"></i></div>
+                            <div>
+                                <h4>Full Experience</h4>
+                                <p>30-minute test ride on your chosen model with a professional guide</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fas fa-user-shield"></i></div>
+                            <div>
+                                <h4>Safety First</h4>
+                                <p>Full safety gear provided including helmet, jacket, and gloves</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fas fa-comments"></i></div>
+                            <div>
+                                <h4>Expert Guidance</h4>
+                                <p>One-on-one consultation with our motorcycle specialists</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fas fa-gift"></i></div>
+                            <div>
+                                <h4>No Obligation</h4>
+                                <p>Free test ride with no purchase commitment required</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="appointment-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="Test Ride">
+                    </div>
+                </div>
+
+                <div class="appointment-form-wrapper reveal-right">
+                    <h3>Schedule Your <span class="accent">Demo</span></h3>
+                    
+                    <div class="step-indicator">
+                        <div class="step active">
+                            <span class="step-number">1</span>
+                            <span class="step-label">Details</span>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">2</span>
+                            <span class="step-label">Bike</span>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">3</span>
+                            <span class="step-label">Schedule</span>
+                        </div>
+                    </div>
+
+                    <form class="appointment-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name *</label>
+                                <input type="text" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name *</label>
+                                <input type="text" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone *</label>
+                                <input type="tel" placeholder="+1 (555) 000-0000" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Select Model *</label>
+                            <select required>
+                                <option value="">Choose your beast</option>
+                                <option value="hayabusa">Suzuki Hayabusa GSX1300R</option>
+                                <option value="ninja-h2">Kawasaki Ninja H2</option>
+                                <option value="s1000rr">BMW S1000RR</option>
+                                <option value="panigale">Ducati Panigale V4</option>
+                                <option value="cbr1000rr">Honda CBR1000RR-R Fireblade</option>
+                                <option value="yzf-r1">Yamaha YZF-R1</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Preferred Dealer *</label>
+                            <select required>
+                                <option value="">Select a dealer</option>
+                                <option value="nyc">MOTO BEAST NYC - New York</option>
+                                <option value="la">MOTO BEAST LA - Los Angeles</option>
+                                <option value="miami">MOTO BEAST Miami</option>
+                                <option value="chicago">MOTO BEAST Chicago</option>
+                                <option value="london">MOTO BEAST London</option>
+                                <option value="dubai">MOTO BEAST Dubai</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Preferred Date *</label>
+                                <input type="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Preferred Time *</label>
+                                <select required>
+                                    <option value="">Select time</option>
+                                    <option value="09:00">9:00 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="14:00">2:00 PM</option>
+                                    <option value="15:00">3:00 PM</option>
+                                    <option value="16:00">4:00 PM</option>
+                                    <option value="17:00">5:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Riding Experience</label>
+                            <select>
+                                <option value="">Select your experience level</option>
+                                <option value="beginner">Beginner (0-2 years)</option>
+                                <option value="intermediate">Intermediate (2-5 years)</option>
+                                <option value="experienced">Experienced (5-10 years)</option>
+                                <option value="expert">Expert (10+ years)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Additional Notes</label>
+                            <textarea placeholder="Any special requests or questions..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">Book Test Ride</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon"><i class="fas fa-motorcycle"></i></span>
+                        <span class="logo-text">MOTO<span class="accent">BEAST</span></span>
+                    </a>
+                    <p>Premium heavy bikes for those who dare to ride the extraordinary.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="models.html">Models</a></li>
+                        <li><a href="engines.html">Engines</a></li>
+                        <li><a href="dealers.html">Dealers</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="appointment.html">Book Test Ride</a></li>
+                        <li><a href="#">Service Centers</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for latest updates and offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MOTO BEAST. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
